@@ -86,8 +86,8 @@ In this level after login i found a link as **View source code**\
 In source code i found a php code, which searches an entered word\
 and here in this code i found a vulnerability that is the user \
 is getting a direct access to the command shell and he can modify it\
-here i entered **; cat /etc/natas_webpass/natas10 # **
+here i entered ** ; cat /etc/natas_webpass/natas10 # **
 here ; is used to enter multiple commands and cat  will display \
 the password of the natas level 10 and # makes other line of code as\
-comments here after submitting and i got the password \
+comments here after submitting and i got the password 
 ### The password for natas10 is EgjlkzB6E8LJyf2Obt4q7q4ewt5ZWSNv
