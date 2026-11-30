@@ -61,3 +61,22 @@ When i checked the source code for the about page i found this\
 **hint: password for webuser natas8 is in /etc/natas_webpass/natas8** \
 We need to add this path to the url and i got the password
 ### The password for natas8 is  ugXL95KQmUAJJj6bMezOlBNDyI9Imwkc 
+
+## Level 7->8
+In this level when i login i found a link as **View source code**\
+In source code i found a php code, Which converts the input secret\
+to a encoded code and we know that code  **3d3d516343746d4d6d6c31566956336**\
+And their the important line of code is :
+```
+function encodeSecret($secret) {
+    return bin2hex(strrev(base64_encode($secret)));
+}
+
+```
+Here this code first decodes the input using **base64 encoder** and\
+and then using **strrev** function it is reversed and then converted \
+to hexadecimal using **bin2hex** function and we need to decode and \
+find the secret by using the reverse process we can get the secret\
+First we need to convert hex to text then reverse the string and \
+decode using base64 decoder and the secret i got is **oubWYf2kBq**
+### The password for natas9 is UdxmI27dTaXmnd1rxKQTfws6jihTdcQ9 
