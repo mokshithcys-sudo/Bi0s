@@ -93,7 +93,7 @@ comments here after submitting and i got the password
 ### The password for natas10 is EgjlkzB6E8LJyf2Obt4q7q4ewt5ZWSNv
 
 ## Level 9->10
-n this level after login i found a link as **View source code**\
+In this level after login i found a link as **View source code**\
 In source code i found a php code, which searches an entered word\
 But in this level special characters are avoided that is **; | &** \
 here we need to use other methods such as .* which is used to search every line\
@@ -101,3 +101,7 @@ and when i entered .* /etc/natas_webpass/natas11 # \
 here .* searches every line/character and we have given a file path\
 and # makes everything as comment and i got the password
 ### The password for natas11 is VUMQDmuITOEHzhviLE5V0VG9cPMQkyxd
+
+## Level 10->11
+In this level after login i found 
+### The password for natas12 is
