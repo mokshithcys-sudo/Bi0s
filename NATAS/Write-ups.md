@@ -58,6 +58,6 @@ to the website and i got the secret code and i got the flag.
 ## Level 6->7 
 In this level after i login i found two links home and about \
 When i checked the source code for the about page i found this\
-**hint: password for webuser natas8 is in /etc/natas_webpass/natas8** \ 
+**hint: password for webuser natas8 is in /etc/natas_webpass/natas8** \
 We need to add this path to the url and i got the password
 ### The password for natas8 is  ugXL95KQmUAJJj6bMezOlBNDyI9Imwkc 
