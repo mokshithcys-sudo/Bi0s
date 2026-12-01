@@ -113,4 +113,29 @@ and by changing the cookie value to the above value we will get the password
 ### The password for natas12 is EAGkE8uzFTxeoTT2mMst9Xy7PX6guEng
 
 ## Level 11->12
-In this level 
+In this level we will get a interface to upload a jpeg file but \
+after uploading we will get a file location and it will show the \
+uploaded picture, here we can use this method to run php code to\
+get the password for the next level, by modifying the file extension\
+first we need to write a php script that is
+```                                               
+<?php
+echo file_get_contents("/etc/natas_webpass/natas13");
+?>
+```
+then we need to modify the extension in the web page and upload \
+then by clicking the file we can see the password
+### The password for natas13 is g8ba0olAzaSJuyS4gnmbdVVigAICLG1k
+
+## Level 12->13
+This level is same as previous level with increased level of security\
+in this the code we can see a line as 
+```
+else if (! exif_imagetype($_FILES['uploadedfile']['tmp_name'])) {
+        echo "File is not an image";}
+```
+Here **exif_imagetype** checks the starting bytes of the uploaded image\
+To over come this security level we need to add a valid image bytes\
+such as **GIF87a** and if we continue with the same process as\
+the before level we will get the password 
+### The password for natas14 is A0xXu2x9FW8rb8OSQ4ei6n5VBbLUz8h8 
