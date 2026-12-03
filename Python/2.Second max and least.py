@@ -1,4 +1,9 @@
-ar = [1,2,3,4,5,6,7,8,9,10]
+ar = []
+n=int(input("Enter the no of elements")
+
+for i in range(n):
+      ar.append(int(input("Enter ")))
+
 max1 = ar[0]
 min1 = ar[0]
 
@@ -8,7 +13,6 @@ for i in ar:
 
     if i<min1:
         min1 = i
-
 
 max2 = ar[0]
 min2 = ar[0]
