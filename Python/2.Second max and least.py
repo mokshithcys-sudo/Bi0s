@@ -16,6 +16,7 @@ for i in ar:
 
 max2 = ar[0]
 min2 = ar[0]
+
 for i in ar:
     if max1 > i > max2 :
         max2 = i
