@@ -158,5 +158,8 @@ And we can successfully login and get the password.
 ### The password for natas15 is GB6USCJYJjwLyYhZUNkE1NwDueiTow6g
 
 ## Level 14->15
-In this level 
+In this level we can see a username option to write and if we type\
+**natas16** it is showing **userexists** if else **user doest not exist**\
+so by this we can say that we are able to get only two out puts \
+either user exists or not, 
 ### The password for natas16 is
