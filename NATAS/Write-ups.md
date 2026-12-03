@@ -139,3 +139,24 @@ To over come this security level we need to add a valid image bytes\
 such as **GIF87a** and if we continue with the same process as\
 the before level we will get the password 
 ### The password for natas14 is A0xXu2x9FW8rb8OSQ4ei6n5VBbLUz8h8 
+
+## Level 13->14
+In this level we need to perform sql injection to login \
+here we can use the basic syntax of sql injection that is\
+```
+" OR 1=1 #
+```
+According to the given code from the sourcecode option\
+```
+    $query = "SELECT * from users where username=\"".$_REQUEST["username"]."\" and password=\"".$_REQUEST["password"]."\"";
+```
+therefore the " will close the username section but for making the \
+condition true we are using OR 1=1 which is true and OR will make the \
+The function to take the 1=1 as the checking condition and at last\
+the # makes the next password query as an comment and will avoid \
+And we can successfully login and get the password.
+### The password for natas15 is GB6USCJYJjwLyYhZUNkE1NwDueiTow6g
+
+## Level 14->15
+In this level 
+### The password for natas16 is
