@@ -56,7 +56,7 @@ And just by seeing the contents i have found the password \
 The command we can use here is **strings data.txt**\
 The password is **B0s2khmbT9u0geKuOoVGW3JZKhndE3BG**
 
-## Bandit level 11->12
+## Bandit level 10->11
 Firstly i have displayed the file contets of data.txt using cat command and copied the \
 Base 64 script, using an online base64 decoder i have decoded the script \
 We can also use the command **base64 -d "script"** to decode it \
