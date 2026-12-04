@@ -150,3 +150,102 @@ curl 'http://challenge.localhost/hack?pass=fjawumxb&security_token=yaanpzkj&secu
 Here we use the same method as in the above level by using ? and &\
 And by using this command i got my flag.
 ### The flag is pwn.college{cxBQhGN9tibtaDrek_wK3rZbKVq.QXzgjMzwCMwQjN0IzW}
+
+## HTTP Forms
+In this we are given a form and by entering a correct string we can get the flag\
+for this level i used the command **cat /challege/server** and checked it and found\
+the correct input string as **qclffozo** and after that i got the flag.
+### The flag is pwn.college{ASW7p0it0BejVNPYS6vMT5xumft.0lNxgDNxwCMwQjN0IzW}
+
+## HTTP Forms (curl)
+In this challenge we need to send a POST request using the **CURL** method\
+First i checked the parameters and found out it as **solution** and the correct \
+required string as **yjivelfj** then the command i have used in the terminal is\
+```
+curl -X POST http://challenge.localhost/fulfill \ -d "yjivelfj"
+```
+Here in this command -X is used for specifying the request method and -d for\
+sending the data to the form and we used key value pair method. And i got \
+the flag
+### The flag is pwn.college{wSQiOco1sBrZXxn9OVv8K6PZDxS.QX2gjMzwCMwQjN0IzW}
+
+## HTTP Forms (netcat)
+In this level we need to send POST request using the netcat method\
+For that i have used the command nc challenge.localhost 80 to connect\
+And the request i wrote is :
+```
+POST /meet HTTP/1.1
+Host: challenge.localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 13
+
+flag=jgqwxaqg
+```
+Here Content-Type will tell the application layer that the method is \
+POST and take it in the form of encoded data and i got the response : 
+```
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Fri, 04 Dec 2026 13:20:15 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 224
+Connection: close
+
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{oAj-b-5SOEQUaFsz_THD-PfTO1E.QX3gjMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+```
+### The flag is pwn.college{oAj-b-5SOEQUaFsz_THD-PfTO1E.QX3gjMzwCMwQjN0IzW}
+
+
+## HTTP Forms (Python)
+In this level we need to give the POST request using python requests library\
+For that we need to write a script and run the script, The script i wrote is\
+```
+import requests
+
+url="http://challenge.localhost/trial"
+
+data = {
+	"auth_key":"ohpwhcfd"
+}
+
+
+response = requests.post(url,data=data)
+
+print(response.status_code)
+print(response.text)
+
+```
+Here the function requests.post(url,data=data) will send a POST request to \
+the url mentioned above and the data is used to post the data. And after \
+running the file i got the flag.
+### The flag is pwn.college{YClpIF7_vKbHRldg1DB37xJ9vri.QX4gjMzwCMwQjN0IzW}
+
+## HTTP Forms without forms
+In this level when we open the website there is no form, so we need to create\
+a form and redirect its action to the local host with the post method \
+the html script i used here is :
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://challenge.localhost/progress" method="post">
+        <input type="text" name="secure_key" value="cfezlwph">
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>
+
+```
+And after opening this on the browser and by clicking the submit button i got the flag
+### The flag is pwn.college{guAfzrDSeOBQt8u4sNQk1ndTkjN.01NxgDNxwCMwQjN0IzW}
