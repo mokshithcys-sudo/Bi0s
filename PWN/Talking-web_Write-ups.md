@@ -204,7 +204,7 @@ Connection: close
 
 ## HTTP Forms (Python)
 In this level we need to give the POST request using python requests library\
-For that we need to write a script and run the script, The script i wrote is\
+For that we need to write a script and run the script, The script i wrote is:
 ```
 import requests
 
@@ -249,3 +249,89 @@ the html script i used here is :
 ```
 And after opening this on the browser and by clicking the submit button i got the flag
 ### The flag is pwn.college{guAfzrDSeOBQt8u4sNQk1ndTkjN.01NxgDNxwCMwQjN0IzW}
+
+## Multiple Form Fields (curl)
+In this level we need to send multiple Form inputs using curl the command 
+i used here is:
+```
+curl -d "keycode=lheciolu"  -d "credential=wzbgnnid" -d "solution=mrvjqgil" http://challenge.localhost/trial
+```
+For this command the output i got is:
+```
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{YBfaFbSVFvXq8vV4FVbNf1FDoNP.QX5gjMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+```
+### The flag is pwn.college{YBfaFbSVFvXq8vV4FVbNf1FDoNP.QX5gjMzwCMwQjN0IzW}
+
+## Multiple Form Fields (netcat)
+We need to do the same thing as the before level but using netcat\
+So after connecting using the command **nc challenge.localhost 80**\
+I have given the request as below :
+```
+POST /gate HTTP/1.1
+Host: challenge.localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 76
+Connection: close
+
+solution=abpcaljk&challenge_key=fstwoxqp&auth_token=algmffdg&verify=zcvhmfbc
+```
+And this is the response i got: 
+```
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Fri, 04 Dec 2026 16:11:02 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 224
+Connection: close
+
+
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{UsoXtBbGFSr65PilWFmyGKWtfn8.QXwkjMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+```
+### The flag is pwn.college{UsoXtBbGFSr65PilWFmyGKWtfn8.QXwkjMzwCMwQjN0IzW}
+
+## HTTP Redirects (netcat)
+
+### The flag is 
+
+## HTTP Redirects (nc)
+### The flag is 
+
+## HTTP Redirects (python)
+### The flag is 
+
+## HTTP Cookies (curl)
+### The flag is
+
+## HTTP Cookies (netcat)
+### The flag is
+
+## HTTP Cookies (python)
+### The flag is
+
+
+
+
+
+
+
+
+
+POST /gate HTTP/1.1
+Host: challenge.localhost
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 76
+Connection: close
+
+solution=abpcaljk&challenge_key=fstwoxqp&auth_token=algmffdg&verify=zcvhmfbc
