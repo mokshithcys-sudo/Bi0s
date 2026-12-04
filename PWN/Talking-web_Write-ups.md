@@ -302,16 +302,120 @@ Connection: close
 ### The flag is pwn.college{UsoXtBbGFSr65PilWFmyGKWtfn8.QXwkjMzwCMwQjN0IzW}
 
 ## HTTP Redirects (netcat)
+In this level the challenge is to find where the redirection is taking to\
+For this we need to use nc command and give a simple get request and it will \
+show you the next redirected page details that is the command i used is \
+nc challenge.localhost 80 and the request i gave is:
+```
+Get / HTTP/1.1
+Host: challenge.localhost    
+Connection: close
+```
+And the response i got is:
+```
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Fri, 04 Dec 2026 17:27:41 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 223
+Location: /ZCyPAiVa-evaluate
+Connection: close
 
-### The flag is 
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/ZCyPAiVa-evaluate">/ZCyPAiVa-evaluate</a>. If not, click the link.
+```
+And from this we will know that the next redirection is to **/ZCyPAiVa-evaluate** \
+And for the flag we need to send a simple get request to this website the \
+request i gave is:
+```
+GET /ZCyPAiVa-evaluate HTTP/1.1
+Host: challenge.localhost
+Connection: close
+```
+And the response i got is, and from this i got the flag.
+```
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Fri, 04 Dec 2026 17:31:28 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 224
+Connection: close
+
+
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{UTsC-BUP0YSITsjOwRJWm2nrdBU.QX5kjMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+```
+### The flag is pwn.college{UTsC-BUP0YSITsjOwRJWm2nrdBU.QX5kjMzwCMwQjN0IzW}
 
 ## HTTP Redirects (nc)
-### The flag is 
+In this Level we need to perform the same task as the previous level but\
+we need to use the curl command that is **curl http://challenge.localhost**\
+From this we will know the next website where it redirects
+```
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/jsiHUrGk-qualify">/jsiHUrGk-qualify</a>. If not, click the link.
+```
+That is **/jsiHUrGk-qualify** and by modifying the command a little \
+That is : **curl http://challenge.localhost/jsiHUrGk-qualify**
+The response i got is:
+~~~
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{82hOXzFe4N4ymdzLGKSafeo5rip.QX4kjMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+~~~
+And we will get the flag
+### The flag is pwn.college{82hOXzFe4N4ymdzLGKSafeo5rip.QX4kjMzwCMwQjN0IzW}
 
 ## HTTP Redirects (python)
-### The flag is 
+This level also follows the same procedure but we need to use python to do\
+By using python we can get the both the redirected page details and flag \
+with one script The script i used here is:
+```
+import requests
+
+url="http://challenge.localhost"
+
+#data = {"secure_key":"cfezlwph}
+
+
+response = requests.get(url)
+
+print(response.status_code)
+print(response.text)
+
+```
+The response i got back is 
+```
+200
+
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>pwn.college{0WtSEKzfOqUbXWpUHYVVbSfA1Am.QXwAzMzwCMwQjN0IzW}</p>
+        </body>
+        </html>
+
+```
+### The flag is pwn.college{0WtSEKzfOqUbXWpUHYVVbSfA1Am.QXwAzMzwCMwQjN0IzW}
 
 ## HTTP Cookies (curl)
+In this level the challenge is to 
 ### The flag is
 
 ## HTTP Cookies (netcat)
@@ -326,12 +430,3 @@ Connection: close
 
 
 
-
-
-POST /gate HTTP/1.1
-Host: challenge.localhost
-Content-Type: application/x-www-form-urlencoded
-Content-Length: 76
-Connection: close
-
-solution=abpcaljk&challenge_key=fstwoxqp&auth_token=algmffdg&verify=zcvhmfbc
