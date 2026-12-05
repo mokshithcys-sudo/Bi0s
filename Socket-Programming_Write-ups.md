@@ -11,3 +11,30 @@ receive data over a network.
 ## Types of Sockets
 
 ### TCP (Transmission Control Protocol)
+- Connection-oriented
+- Reliable data transmission
+- Maintains data order
+- Uses a three-way handshake
+
+### UPD (User Datagram Protocol)
+- Connectionless
+- Faster with lower Dependency
+- Does not guarantee delivery or ordering
+
+## Important Socket Functions
+
+## 3. Important Socket Functions
+
+| Function | Purpose |
+|---|---|
+| `socket()` | Creates a socket |
+| `bind()` | Assigns IP and port |
+| `listen()` | Waits for connections |
+| `accept()` | Accepts client connection |
+| `connect()` | Connects to server |
+| `send()` | Sends data |
+| `sendall()` | Sends all supplied data |
+| `recv()` | Receives data |
+| `close()` | Closes socket |
+
+
