@@ -58,7 +58,7 @@ receive data over a network.
 import socket
 
 # Create socket
-server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+server = socket.socket()
 
 # Bind IP address and port
 server.bind(("127.0.0.1", 12345))
