@@ -53,21 +53,62 @@ receive data over a network.
 5. Close connection
 
 
+### Basic Server code
+```
+import socket
 
+# Create socket
+server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
+# Bind IP address and port
+server.bind(("127.0.0.1", 12345))
 
+# Listen for connections
+server.listen(1)
 
+print("Server is waiting for connection...")
 
+# Accept client connection
+conn, addr = server.accept()
 
+print("Connected to:", addr)
 
+# Receive message
+data = conn.recv(1024).decode()
 
+print("Client says:", data)
 
+# Send response
+conn.send("Hello Client!".encode())
 
+# Close connection
+conn.close()
+server.close()
 
+```
 
+### Basic Client side code
+```
+import socket
 
+# Create socket
+client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
+# Connect to server
+client.connect(("127.0.0.1", 12345))
 
+# Send message
+client.send("Hello Server!".encode())
+
+# Receive response
+data = client.recv(1024).decode()
+
+print("Server says:", data)
+
+# Close connection
+client.close()
+
+```
 
 
 
