@@ -390,9 +390,6 @@ import requests
 
 url="http://challenge.localhost"
 
-#data = {"secure_key":"cfezlwph}
-
-
 response = requests.get(url)
 
 print(response.status_code)
@@ -415,18 +412,129 @@ The response i got back is
 ### The flag is pwn.college{0WtSEKzfOqUbXWpUHYVVbSfA1Am.QXwAzMzwCMwQjN0IzW}
 
 ## HTTP Cookies (curl)
-In this level the challenge is to 
-### The flag is
+In this level the challenge is to request the server and we need to send \
+the required cookie value and get the password, First i used the command\
+**curl -i http://challenge.localhost** for the cookie value, the response 
+i got is:
+```
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Sat, 05 Dec 2026 04:59:04 GMT
+Content-Length: 189
+Location: /
+Set-Cookie: cookie=1be3a1f44da195945808497eebfef48e; Path=/
+Server: pwn.college
+Connection: close
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.
+```
+Clearly we can see the cookie and its value, then i used the command\
+**curl -b "cookie=1be3a1f44da195945808497eebfef48e" http://challenge.localhost**\
+And got the flag as the responce
+### The flag is pwn.college{kEorIwrGD_48C5WksYbm8612KS4.QXxAzMzwCMwQjN0IzW}
 
 ## HTTP Cookies (netcat)
-### The flag is
+Here we need to do the same thing as the previous level but by using netcat\
+For that i used the command **nc challenge.localhost 80** to connect, then\
+```
+GET / HTTP/1.1
+Host: challenge.localhost
+Connection: close
+```
+And the response included the cookie value:
+```
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.0.6 Python/3.8.10
+Date: Sat, 05 Dec 2026 05:09:13 GMT
+Content-Length: 189
+Location: /
+Set-Cookie: cookie=4af3ce393c5befe63cf0d558f13c65fe; Path=/
+Server: pwn.college
+Connection: close
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.
+```
+And after that i used the same command as before and added the cookie value \
+for getting the flag that is:
+```
+GET / HTTP/1.1
+Host: challenge.localhost
+Cookie: cookie=4af3ce393c5befe63cf0d558f13c65fe
+Connection: close
+```
+### The flag is pwn.college{IgJR6W5UaHobF00I6EKZeWZMqMX.QXyAzMzwCMwQjN0IzW}
+
 
 ## HTTP Cookies (python)
-### The flag is
+In this level we need to send the cookie value using Python \
+For that the first to get the value of the cookie i used the code:\
+```
+import requests
+
+url="http://challenge.localhost"
+
+response = requests.get(url)
+
+print(response.status_code)
+print(response.text)
+```
+But after running it i directly got the flag because Python's requests \
+library automatically handles the HTTP communication for you, whereas \
+with Netcat (nc), and curl we should manually construct the HTTP request.
+### The flag is pwn.college{YG0mS_y0suKJH_Jou3oQdxnCMRX.QXzAzMzwCMwQjN0IzW}
 
 
+## Server State (Python)
+In this level we need to make more than 1 state-full requests using python\
+For this we can use the same script as before level as we know python request\
+library handles itself and make requests and i got the flag.
+### The flag is pwn.college{E4GQ7VnuTjuQ0vGeRgv0-U-akoM.QX2AzMzwCMwQjN0IzW}
+
+## Listening Web
+In this level we need to built a serer and listen and get the flag\
+for that first we need to copy any of the starting levels server code and\
+modify it that is port no from 80 to 1337 and host name from challenge.localhost \
+to localhost and if we run the script the server will start, the code i used is:
+```
+#!/opt/pwn.college/python
+
+import flask
+import os
+
+app = flask.Flask(__name__)
 
 
+@app.route("/", methods=["GET"])
+def challenge():
+    if "Firefox" not in flask.request.headers.get("User-Agent"):
+        flask.abort(400, "You are using an incorrect client to access this resource!")
+
+    return f"""
+        <html>
+          <head><title>Talking Web</title></head>
+        <body>
+          <h1>Great job!</h1>
+          <p>{open("/flag").read().strip()}</p>
+        </body>
+        </html>
+    """
+
+
+app.secret_key = os.urandom(8)
+app.run("localhost", 1337)
+```
+then we need to run the command /challenge/client to start the client service\
+then we need to open **http://localhost:1337/** and need to list in the terminal\
+and we will get the flag.
+### The flag is pwn.college{A7imTDT4XbLfT1RBY69jwTM8HNn.0VOzgDNxwCMwQjN0IzW}
 
 
 
