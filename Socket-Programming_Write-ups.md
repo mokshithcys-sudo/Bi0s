@@ -79,7 +79,7 @@ data = conn.recv(1024).decode()
 print("Client says:", data)
 
 # Send response
-conn.send("Hello Client!".encode())
+conn.send("Hello Client! ".encode())
 
 # Close connection
 conn.close()
