@@ -26,7 +26,7 @@ receive data over a network.
 ## 3. Important Socket Functions
 
 | Function | Purpose |
-|---|---|
+|:---|:---|
 | `socket()` | Creates a socket |
 | `bind()` | Assigns IP and port |
 | `listen()` | Waits for connections |
