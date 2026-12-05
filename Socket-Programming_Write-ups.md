@@ -117,7 +117,7 @@ client.close()
 - Web servers
 - Network monitoring
 - Network diagnostic tools
-- 
+- Client-server applications
 
 
 
