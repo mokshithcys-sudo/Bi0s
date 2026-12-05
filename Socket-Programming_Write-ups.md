@@ -23,8 +23,6 @@ receive data over a network.
 
 ## Important Socket Functions
 
-## 3. Important Socket Functions
-
 | Function | Purpose |
 |:---|:---|
 | `socket()` | Creates a socket |
@@ -36,5 +34,43 @@ receive data over a network.
 | `sendall()` | Sends all supplied data |
 | `recv()` | Receives data |
 | `close()` | Closes socket |
+
+### Basic Server Workflow
+
+1. Create Socket
+2. Bind IP address and Port
+3. Listen for connection
+4. Receive client data
+5. Send responce
+6. Close connection
+
+### Basic Client Workflow
+
+1. Create Socket
+2. Connect to server
+3. Send data
+4. Receive response
+5. Close connection
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
