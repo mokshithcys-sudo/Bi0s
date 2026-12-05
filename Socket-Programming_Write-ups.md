@@ -116,7 +116,8 @@ client.close()
 - File transfer applications
 - Web servers
 - Network monitoring
-- Network diagnostic
+- Network diagnostic tools
+- 
 
 
 
