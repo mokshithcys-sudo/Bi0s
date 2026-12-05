@@ -92,7 +92,7 @@ server.close()
 import socket
 
 # Create socket
-client = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+client = socket.socket(s)
 
 # Connect to server
 client.connect(("127.0.0.1", 12345))
