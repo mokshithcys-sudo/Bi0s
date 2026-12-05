@@ -103,7 +103,7 @@ client.send("Hello Server!".encode())
 # Receive response
 data = client.recv(1024).decode()
 
-print("Server says:", data)
+print("Server says :", data)
 
 # Close connection
 client.close()
