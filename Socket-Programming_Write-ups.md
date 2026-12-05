@@ -111,7 +111,8 @@ client.close()
 ```
 
 ## Some applications
-
+- Chat applications
+- 
 
 
 
