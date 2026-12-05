@@ -113,6 +113,8 @@ client.close()
 ## Some applications
 
 - Chat applications
+- File transfer applications
+- Web servers
 - 
 
 
