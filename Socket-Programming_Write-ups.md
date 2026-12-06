@@ -74,7 +74,7 @@ print("Connected to:", addr)
 # Receive message
 data = conn.recv(1024).decode()
 
-print("Client says:", data)
+print("Client says: ", data)
 
 # Send response
 conn.send("Hello Client! ".encode())
