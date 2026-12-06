@@ -82,7 +82,6 @@ conn.send("Hello Client! ".encode())
 # Close connection
 conn.close()
 server.close()
-
 ```
 
 ### Basic Client side code
@@ -105,7 +104,6 @@ print("Server says :", data)
 
 # Close connection
 client.close()
-
 ```
 
 ## Some applications
