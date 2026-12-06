@@ -6,7 +6,6 @@
 
 <img width="1200" height="800" alt="resized_writeup_1200x800" src="https://github.com/user-attachments/assets/4caa3c9a-1a75-43d9-8466-fd48e9f0d394" />
 
-
 ## Types of Sockets
 
 ### TCP (Transmission Control Protocol)
