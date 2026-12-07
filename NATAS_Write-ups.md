@@ -108,7 +108,7 @@ That the value for showing the password is given by default as no\
 we need to change it using the cookie method, first we need to copy\
 the value of the cookie and decode it using url decode, base64 decode \
 and last repeated xor decryption and we will get a value that is\
-``` EGAgHwQ1IxYYMSQYGSZxTUk7NgRJbnEVDCE8GwQwcU1JYTURDSQ1EUk ```
+``` EGAgHwQ1IxYYMSQYGSZxTUk7NgRJbnEVDCE8GwQwcU1JYTURDSQ1EUk ```\
 and by changing the cookie value to the above value we will get the password
 ### The password for natas12 is EAGkE8uzFTxeoTT2mMst9Xy7PX6guEng
 
