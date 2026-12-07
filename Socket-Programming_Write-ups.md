@@ -51,7 +51,7 @@
 5. Close connection
 
 
-### Basic Server code
+### Basic Server side code
 ```
 import socket
 
