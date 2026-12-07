@@ -97,8 +97,8 @@ In this level after login i found a link as **View source code**\
 In source code i found a php code, which searches an entered word\
 But in this level special characters are avoided that is **; | &** \
 here we need to use other methods such as .* which is used to search every line\
-and when i entered .* /etc/natas_webpass/natas11 # \
-here .* searches every line/character and we have given a file path\
+and when i entered **". * /etc/natas_webpass/natas11 #"** In this command\
+The .* searches every line/character and we have given a file path\
 and # makes everything as comment and i got the password
 ### The password for natas11 is VUMQDmuITOEHzhviLE5V0VG9cPMQkyxd
 
