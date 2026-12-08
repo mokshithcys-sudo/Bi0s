@@ -159,7 +159,7 @@ And we can successfully login and get the password.
 
 ## Level 14->15
 In this level we can see a username option to write and if we type\
-**natas16** it is showing **userexists** if else **user doest not exist**\
+**natas16** it is showing **userexists** if else **user does not exist**\
 so by this we can say that we are able to get only two out puts \
 either user exists or not, and the vulnerability in this level is Boolean based\
 SQL injection, which means we need to figure out the password by brute forcing \
