@@ -57,6 +57,15 @@ Based on our requirement we can have 4 combinations:
 - IPv6 + TCP	socket.socket(socket.AF_INET6, socket.SOCK_STREAM)
 - IPv6 + UDP	socket.socket(socket.AF_INET6, socket.SOCK_DGRAM)
 
+### bind()
+This command is used to assign an IP address and port number to a\
+socket, in simple terms bind() will tell to use this ip and port number\
+for communication. Basic syntax:
+```
+server.bind((host,port))
+```
+Here 
+
 ### Basic Server Workflow
 
 1. Create Socket
