@@ -46,11 +46,16 @@ s = socket.socket()
 By default we are given IPv4 and TCP option if not we can even give by\
 your requirement that is IPv4, IPv6 and TCP or UDP
 1. socket.AF_INET – Specifies IPv4 addressing.
-2. socket.SOCK_STREAM – Specifies TCP communication.
-3. 
+2. socket.AF_INET6 - Specifies IPv6 addressing.
+3. socket.SOCK_STREAM – Specifies TCP communication.
+4. socket.SOCK_DGRAM - Specifies UDP communication.
 
+Based on our requirement we can have 4 combinations:
 
-
+- IPv4 + TCP	socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+- IPv4 + UDP	socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+- IPv6 + TCP	socket.socket(socket.AF_INET6, socket.SOCK_STREAM)
+- IPv6 + UDP	socket.socket(socket.AF_INET6, socket.SOCK_DGRAM)
 
 ### Basic Server Workflow
 
