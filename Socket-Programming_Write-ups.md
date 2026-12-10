@@ -43,6 +43,14 @@ import socket
 
 s = socket.socket()
 ```
+By default we are given IPv4 and TCP option if not we can even give by\
+your requirement that is IPv4, IPv6 and TCP or UDP
+1. socket.AF_INET – Specifies IPv4 addressing.
+2. socket.SOCK_STREAM – Specifies TCP communication.
+3. 
+
+
+
 
 ### Basic Server Workflow
 
