@@ -12,7 +12,7 @@ The password is **PK8fYLZg2hnHSz83plBL1iEPKdD3QToB**
 ## Bandit level 2->3
 I have found the password from --spaces in this filename-- file using " " function \
 And i have used cat command to display it \
-The command i used here is **cat "--spaces in this filename--** \
+The command i used here is **cat "--spaces in this filename--"** \
 The password is **7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME**
 
 ## Bandit level 3->4
