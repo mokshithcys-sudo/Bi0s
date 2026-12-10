@@ -33,6 +33,17 @@
 | `recv()` | Receives data |
 | `close()` | Closes socket |
 
+### socket()
+
+This function is mainly used for starting a connection or can be said as\
+creating a socket object which allows to start a communication between \
+two or more devices. Basic syntax:
+```
+import socket
+
+s = socket.socket()
+```
+
 ### Basic Server Workflow
 
 1. Create Socket
