@@ -116,7 +116,7 @@ socket.sendall(data)
 here data means the data you want to send. Usually this command is associated\
 with .encode() as the communication can only be happened when only the data \
 is shared in the form of bytes so the .encode() function changes the data into\
-to bytes and transport and .decode is used to transform from bytes to strings\
+to bytes and transport and .decode is used to transform from bytes to strings
 
 ### recv()
 This command is used to receive data sent from another device or application \
@@ -131,7 +131,7 @@ command .decode() to convert bytes to string
 ### close()
 This command is used to close a socket connection when communication is finished.\
 Example when we call on a mobile after finishing the talking, they hang up. \
-Similarly close() command tells the operating system to stop/close the connection\
+Similarly close() command tells the operating system to stop/close the connection
 ```
 socket.close()
 ```
