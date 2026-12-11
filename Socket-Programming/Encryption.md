@@ -26,8 +26,9 @@ and open a box.
 1. Sender has plaintext.
 2. Sender encrypts it using a secret key.
 3. Ciphertext is transmitted.
-4. Receiver uses the same secret key.
-5. Receiver decrypts the message.
+4. Sender sends his secret key.
+5. Receiver uses the same secret key.
+6. Receiver decrypts the message.
 
 ### Types of Symmetric encryption
 
@@ -50,7 +51,7 @@ opening but only the owner can open the box and read the letter.
 ### Working 
 The main advantage of this method is that, when you encrypt using the\
 the public key you can only decrypt using the private key making it\
-much secure than Symmetric encryption
+much secure than Symmetric encryption 
 
 
 
