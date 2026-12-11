@@ -1,3 +1,5 @@
+## Encryption in Python
+
 In Socket programming, Server and clients can communicate using \
 TCP and UDP protocols. But without encryption the sent message \
 can be seen in the unprotected channel.
