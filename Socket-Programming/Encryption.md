@@ -10,7 +10,8 @@ There are two main types of encryption, they are
 
 other types of encryption include Hashing and Hybrid encryption\
 Technically, Hashing is not a type of encryption method but it \
-is a cryptographic technique.\
+is a cryptographic technique.
+
 Where as Hybrid encryption is a technique that combines both \
 symmetric and asymmetric encryption to provide more secure and\
 efficient communication.
