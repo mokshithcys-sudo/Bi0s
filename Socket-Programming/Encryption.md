@@ -70,4 +70,3 @@ much secure than Symmetric encryption
 |Key management | Difficult when many users are involved | Easier to manage public keys|
 |Performance | Requires less computational power | Requires more computational power|
 |Main purpose	|Encrypting large amounts of data	|Secure key exchange, authentication and digital signatures|
-|Examples	| AES, DES, 3DES, ChaCha20 | RSA, ECC, ElGamal
