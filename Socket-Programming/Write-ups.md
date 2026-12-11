@@ -86,12 +86,30 @@ if for example the value of backlog is 5, that means there can be at most 5 devi
 in the queue before accepting the current user.
 
 
+### accept()
+This command is used to accept an incoming client connection. It is one of the \
+most important commands when creating a TCP client-server applications\
+The basic syntax for it is:
+```
+client_socket, client_address = server_socket.accept()
+```
+Here client_socket stores the socket number and client_address stores the\
+IPv4 or IPv6 address based on the requirement.
 
+And it is not used in UDP based connection as it does not require a connection\
+to be established before sending data, in general UDP uses the command **recvfrom(1024)**\
+and also it does not use **send()** instead it uses **sendto()**
 
+### connect()
+This command is used by a client to establish a connection with a server.\
+It tell python which server you want to connect and you need to give the\
+IP address and the port number you want to connect.
+```
+client_socket.connect((IP_ADDRESS, PORT))
+```
 
-
-
-
+### send()
+This command is used to send data to the listeners 
 
 
 
