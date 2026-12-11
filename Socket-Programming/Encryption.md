@@ -57,3 +57,17 @@ much secure than Symmetric encryption
 
 1. RSA - Encryption and digital signatures
 2. ECC - Public-key cryptography using elliptic curves
+
+
+## Difference between Symmetric and Asymmetric Encryption
+
+| Feature	| Symmetric Encryption	| Asymmetric Encryption |
+| --- |---|---|
+|Keys used | Uses a single key | Uses two keys|
+|Key types | Same key for encryption and decryption	| Public key and private key|
+|Speed | Faster| Slower|
+|Security	| Key must be shared securely	| Private key is never shared|
+|Key management | Difficult when many users are involved | Easier to manage public keys|
+|Performance | Requires less computational power | Requires more computational power|
+|Main purpose	|Encrypting large amounts of data	|Secure key exchange, authentication and digital signatures|
+|Examples	| AES, DES, 3DES, ChaCha20 | RSA, ECC, ElGamal
