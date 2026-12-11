@@ -39,7 +39,7 @@ enc_message = fnt.encrypt(ori_message.encode())
 
 print(enc_message)
 ```
-```bash
+```*Out Put*
 hello
 ```
  
