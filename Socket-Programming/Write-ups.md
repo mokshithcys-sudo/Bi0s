@@ -73,7 +73,7 @@ server.bind(details)
 
 ### listen()
 This command is used to start listening for incoming client connection requests.\
-Think of it like opening a reception desk: the server is ready to receive clients,\ 
+Think of it like opening a reception desk: the server is ready to receive clients,\
 but it hasn't accepted anyone yet. 
 ```
 server.listen(backlog)
