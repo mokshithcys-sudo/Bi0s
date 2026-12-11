@@ -113,20 +113,28 @@ socket connection, The basic syntax is
 ```
 socket.sendall(data)
 ```
-here 
+here data means the data you want to send. Usually this command is associated\
+with .encode() as the communication can only be happened when only the data \
+is shared in the form of bytes so the .encode() function changes the data into\
+to bytes and transport and .decode is used to transform from bytes to strings\
 
+### recv()
+This command is used to receive data sent from another device or application \
+through a network connection. The basic syntax is 
+```
+data = client_socket.recv(1024)
+```
+Here 1024 does not mean Python will always receive exactly 1024 bytes. It means \
+it can receive up to 1024 bytes in that call. And after this command we use the\
+command .decode() to convert bytes to string 
 
-
-
-
-
-
-
-
-
-
-
-
+### close()
+This command is used to close a socket connection when communication is finished.\
+Example when we call on a mobile after finishing the talking, they hang up. \
+Similarly close() command tells the operating system to stop/close the connection\
+```
+socket.close()
+```
 
 ## Basic Server Workflow
 
