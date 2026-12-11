@@ -21,10 +21,10 @@ fnt =Fernet(key)
 
 The above code will make the encryption and decryption to work\
 also i have used two important functions here to make it happen\
-that is **.encrypt(data)** **.decrypt(data)** here data mean the\
+that is `.encrypt(data)` ,`.decrypt(data)` here data mean the\
 message you want to send, but here you need to remember one point\
-before using the **.encrypt()** we need to convert the data into\
-bytes from strings by using the function **.encode()** which \
+before using the `.encrypt()` we need to convert the data into\
+bytes from strings by using the function `.encode()` which \
 convert the strings to bytes which the system can process.
 ```
 from cryptography.fernet import Fernet
@@ -45,7 +45,7 @@ b'gAAAAABrHEcVGU0IxWA-0rCraYnVJ3xbpQf9CJo-6jj0s0FzaZI1h9hKCn-qHUQEMjGiD2odF07qOm
 ```
  here the **b''** mean that still the data is in the form of bytes.
 
- Now for Decryption we need to use the function `.decrypt`
+ Now for Decryption we need to use the function `.decrypt()`
 
 
 
