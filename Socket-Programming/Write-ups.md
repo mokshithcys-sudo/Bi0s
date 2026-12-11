@@ -28,7 +28,6 @@
 | `listen()` | Waits for connections |
 | `accept()` | Accepts client connection |
 | `connect()` | Connects to server |
-| `send()` | Sends data |
 | `sendall()` | Sends all supplied data |
 | `recv()` | Receives data |
 | `close()` | Closes socket |
@@ -108,9 +107,13 @@ IP address and the port number you want to connect.
 client_socket.connect((IP_ADDRESS, PORT))
 ```
 
-### send()
-This command is used to send data to the listeners 
-
+### sendall()
+This command is used to send data to the listeners through an established \
+socket connection, The basic syntax is
+```
+socket.sendall(data)
+```
+here 
 
 
 
