@@ -64,7 +64,48 @@ for communication. Basic syntax:
 ```
 server.bind((host,port))
 ```
-Here 
+Here we are using double (()) because we are assign the values as a tuple\
+we can also use the syntax:
+```
+details=(host,port)
+
+server.bind(details)
+```
+
+### listen()
+This command is used to start listening for incoming client connection requests.\
+Think of it like opening a reception desk: the server is ready to receive clients,\ 
+but it hasn't accepted anyone yet. 
+```
+server.listen(backlog)
+```
+here backlog means the maximum number of pending requests that can wait in the \
+queue before accepting the first person. 
+
+if for example the value of backlog is 5, that means there can be at most 5 devices\
+in the queue before accepting the current user.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Basic Server Workflow
 
