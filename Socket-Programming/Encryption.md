@@ -55,10 +55,10 @@ much secure than Symmetric encryption
 
 ### Types of Asymmetric encryption
 
-1. RSA	Encryption and digital signatures
-2. ECC	Public-key cryptography using elliptic curves
-3. ElGamal	Public-key encryption
-4. Ed25519	Digital signatures
+1. RSA - Encryption and digital signatures
+2. ECC - Public-key cryptography using elliptic curves
+3. ElGamal - Public-key encryption
+4. Ed25519 - Digital signatures
 
 
 
