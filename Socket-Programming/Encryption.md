@@ -19,4 +19,69 @@ efficient communication.
 ## 1. Symmetric Encryption
 In this type of method we use the same secret key for both encryption \
 and decryption. In simple terms it means we use the same key to lock \
-and open a box 
+and open a box.
+
+### How it works
+
+1. Sender has plaintext.
+2. Sender encrypts it using a secret key.
+3. Ciphertext is transmitted.
+4. Receiver uses the same secret key.
+5. Receiver decrypts the message.
+
+### Types of Symmetric encryption
+
+1. AES Advanced Encryption Standard
+2. DES Data Encryption Standard
+3. 3DES Triple DES (Enhanced version of DES)
+4. ChaCha20 Modern method
+
+## 2. Asymmetric encryption
+
+Asymmetric encryption uses two mathematically related keys:
+1. Public key: Can be shared with anyone.
+2. Private key: Must be kept secret.
+
+Everyone can get to access ones public key but not their private key
+
+Think of it like a mail box, Anyone can drop a letter using the public\
+opening but only the owner can open the box and read the letter.
+
+### Working 
+The main advantage of this method is that, when you encrypt using the\
+the public key you can only decrypt using the private key making it\
+much secure than Symmetric encryption
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
