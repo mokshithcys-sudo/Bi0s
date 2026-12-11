@@ -32,10 +32,10 @@ and open a box.
 
 ### Types of Symmetric encryption
 
-1. AES        Advanced Encryption Standard
-2. DES        Data Encryption Standard
-3. 3DES       Triple DES (Enhanced version of DES)
-4. ChaCha20   Modern method
+1. AES  - Advanced Encryption Standard
+2. DES  - Data Encryption Standard
+3. 3DES - Triple DES (Enhanced version of DES)
+4. ChaCha20 - Modern method
 
 ## 2. Asymmetric encryption
 
