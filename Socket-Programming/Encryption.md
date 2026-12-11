@@ -21,7 +21,7 @@ In this type of method we use the same secret key for both encryption \
 and decryption. In simple terms it means we use the same key to lock \
 and open a box.
 
-### How it works
+### Working
 
 1. Sender has plaintext.
 2. Sender encrypts it using a secret key.
