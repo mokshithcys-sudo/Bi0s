@@ -53,9 +53,12 @@ The main advantage of this method is that, when you encrypt using the\
 the public key you can only decrypt using the private key making it\
 much secure than Symmetric encryption 
 
+### Types of Asymmetric encryption
 
-
-
+1. RSA	Encryption and digital signatures
+2. ECC	Public-key cryptography using elliptic curves
+3. ElGamal	Public-key encryption
+4. Ed25519	Digital signatures
 
 
 
