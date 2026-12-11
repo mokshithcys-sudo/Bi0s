@@ -76,7 +76,7 @@ In this we need to know about **cookies** and their Manipulation\
 So in short cookie is a small piece of data that a website stores \
 in your browser to remember information about you.\
 So we need to change it in this level so we need to go to developer \
-tools and change the cookie value from 0 to 5 and we can get the password\
+tools and change the cookie value from 0 to 5 and we can get the password
 ### The password for natas6 is 7mhjtShJAcld2NYbKHEadnhEwRn2P8VT
 
 ## Level 5->6
@@ -91,7 +91,10 @@ to the website and i got the secret code and i got the flag.
 In this level after i login i found two links home and about \
 When i checked the source code for the about page i found this\
 **hint: password for webuser natas8 is in /etc/natas_webpass/natas8** \
-We need to add this path to the url and i got the password
+We need to add this path to the url to get the password
+```
+http://natas7.natas.labs.overthewire.org/index.php?page=/etc/natas_webpass/natas8
+```
 ### The password for natas8 is  ugXL95KQmUAJJj6bMezOlBNDyI9Imwkc 
 
 ## Level 7->8
