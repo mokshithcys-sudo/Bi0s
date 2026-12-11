@@ -43,8 +43,7 @@ Output:
 ```
 b'gAAAAABrHEcVGU0IxWA-0rCraYnVJ3xbpQf9CJo-6jj0s0FzaZI1h9hKCn-qHUQEMjGiD2odF07qOmpyqRRfKXla__aMqo9n8U2gLObSHc_1o9ZIHkFc1sk='
 ```
- here the **b''** mean that still the data is in the form of\
- bytes.
+ here the **b''** mean that still the data is in the form of bytes.
 
  Now for Decryption we need to use the function **.decrypt**
 
