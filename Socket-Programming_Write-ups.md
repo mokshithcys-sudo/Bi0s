@@ -107,7 +107,7 @@ in the queue before accepting the current user.
 
 
 
-### Basic Server Workflow
+## Basic Server Workflow
 
 1. Create Socket
 2. Bind IP address and Port
@@ -116,7 +116,7 @@ in the queue before accepting the current user.
 5. Send responce
 6. Close connection
 
-### Basic Client Workflow
+## Basic Client Workflow
 
 1. Create Socket
 2. Connect to server
