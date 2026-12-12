@@ -270,7 +270,7 @@ For this command the output i got is:
 
 ## Multiple Form Fields (netcat)
 We need to do the same thing as the before level but using netcat\
-So after connecting using the command **nc challenge.localhost 80**\
+So after connecting using the command **nc challenge.localhost 80** \
 I have given the request as below :
 ```
 POST /gate HTTP/1.1
