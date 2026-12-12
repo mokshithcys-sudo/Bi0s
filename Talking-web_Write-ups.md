@@ -433,8 +433,8 @@ Connection: close
 <p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.
 ```
 Clearly we can see the cookie and its value, then i used the command\
-**curl -b "cookie=1be3a1f44da195945808497eebfef48e" http://challenge.localhost**\
-And got the flag as the responce
+**curl -b "cookie=1be3a1f44da195945808497eebfef48e" http://challenge.localhost** and\
+got the flag as the responce
 ### The flag is pwn.college{kEorIwrGD_48C5WksYbm8612KS4.QXxAzMzwCMwQjN0IzW}
 
 ## HTTP Cookies (netcat)
