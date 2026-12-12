@@ -439,7 +439,7 @@ got the flag as the responce
 
 ## HTTP Cookies (netcat)
 Here we need to do the same thing as the previous level but by using netcat\
-For that i used the command **nc challenge.localhost 80** to connect, then\
+For that i used the command **nc challenge.localhost 80** to connect, then
 ```
 GET / HTTP/1.1
 Host: challenge.localhost
