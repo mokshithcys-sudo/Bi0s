@@ -357,7 +357,7 @@ Connection: close
 
 ## HTTP Redirects (nc)
 In this Level we need to perform the same task as the previous level but\
-we need to use the curl command that is **curl http://challenge.localhost**\
+we need to use the curl command that is **curl http://challenge.localhost** and \
 From this we will know the next website where it redirects
 ```
 <!doctype html>
