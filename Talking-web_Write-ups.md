@@ -532,7 +532,7 @@ app.secret_key = os.urandom(8)
 app.run("localhost", 1337)
 ```
 then we need to run the command /challenge/client to start the client service\
-then we need to open **http://localhost:1337/** and need to list in the terminal\
+then we need to open **http://localhost:1337/** and need to listen in the terminal\
 and we will get the flag.
 ### The flag is pwn.college{A7imTDT4XbLfT1RBY69jwTM8HNn.0VOzgDNxwCMwQjN0IzW}
 
