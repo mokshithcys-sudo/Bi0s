@@ -37,7 +37,7 @@ to get the password.
 ## Level 3->4
 In this level the main gole is to change the responce header and by doing \
 that we can get our flag. So first i opened the developer page and went to \
-network page and checked the header option.There i find **Referer: \ 
+network page and checked the header option.There i find **Referer: \
 http://natas4.natas.labs.overthewire.org/** and i have sent a new request\
 Modifying the Referer header.\
 For re sending the request i have used `curl` method 
