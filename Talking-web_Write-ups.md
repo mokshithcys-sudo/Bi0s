@@ -536,5 +536,29 @@ then we need to open **http://localhost:1337/** and need to listen in the termin
 and we will get the flag.
 ### The flag is pwn.college{A7imTDT4XbLfT1RBY69jwTM8HNn.0VOzgDNxwCMwQjN0IzW}
 
+## Speaking redirects 
+
+### Challenge objective
+Build a webserver using python that redirects a user from your client server\
+listening on port no 1337 to the original challenge server end point\
+
+We need three terminals one for `/challenge/server` one for hosting the\
+redirection and the third one for `/challenge/client`
+
+The end point : `/complete`
+
+```
+from flask import Flask, redirect
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return redirect("http://challenge.localhost/complete")
+
+app.run("localhost", 1337)
+
+```
 
 
+### The flag is pwn.college{0Xvnvq6QWe9fd-zTksiyBVSBCxm.0FM0gDNxwCMwQjN0IzW
