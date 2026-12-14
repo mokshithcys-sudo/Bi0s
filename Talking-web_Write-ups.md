@@ -540,7 +540,7 @@ and we will get the flag.
 
 ### Challenge objective
 Build a webserver using python that redirects a user from your client server\
-listening on port no 1337 to the original challenge server end point\
+listening on port no 1337 to the original challenge server end point
 
 We need three terminals one for `/challenge/server` one for hosting the\
 redirection and the third one for `/challenge/client`
