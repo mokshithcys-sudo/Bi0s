@@ -355,7 +355,7 @@ Connection: close
 ```
 ### The flag is pwn.college{UTsC-BUP0YSITsjOwRJWm2nrdBU.QX5kjMzwCMwQjN0IzW}
 
-## HTTP Redirects (nc)
+## HTTP Redirects (Curl)
 In this Level we need to perform the same task as the previous level but\
 we need to use the curl command that is **curl http://challenge.localhost** and \
 From this we will know the next website where it redirects
