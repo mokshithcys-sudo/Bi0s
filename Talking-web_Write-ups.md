@@ -578,7 +578,11 @@ app.run("localhost", 1337)
 
 ## HTTP Get Parameters (Javascript)
 
+
+### The flag is
+
 ## HTTP Forms (Javascript)
 
+### The flag is
 
 
