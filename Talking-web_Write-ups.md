@@ -561,4 +561,24 @@ app.run("localhost", 1337)
 ```
 
 
-### The flag is pwn.college{0Xvnvq6QWe9fd-zTksiyBVSBCxm.0FM0gDNxwCMwQjN0IzW
+### The flag is pwn.college{0Xvnvq6QWe9fd-zTksiyBVSBCxm.0FM0gDNxwCMwQjN0IzW}
+
+
+## JavaScript Redirects
+
+### The flag is
+
+## Including JavaScript
+
+### The flag is
+
+## HTTP (Javascript)
+
+### The flag is
+
+## HTTP Get Parameters (Javascript)
+
+## HTTP Forms (Javascript)
+
+
+
