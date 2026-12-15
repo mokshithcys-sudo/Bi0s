@@ -565,8 +565,26 @@ app.run("localhost", 1337)
 
 
 ## JavaScript Redirects
+In this level we need to write a simple java script code to \
+redirect to other page for that i used the code 
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Redirect</title>
+</head>
+<body>
 
-### The flag is
+<script>
+    window.location = "http://challenge.localhost/access";
+</script>
+
+</body>
+</html>
+```
+after saving it in the location `/home/hacker/public_html/` as solve.html\
+i ran the command `/challenge/server` and `/challenge/client` and i got the flag
+### The flag is pwn.college{0IrxlHNlE160OhtUXhIHYgOqu00.0VNxATNxwiM3UDNwIzW
 
 ## Including JavaScript
 
