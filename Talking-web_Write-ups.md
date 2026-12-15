@@ -584,7 +584,7 @@ redirect to other page for that i used the code
 ```
 after saving it in the location `/home/hacker/public_html/` as solve.html\
 i ran the command `/challenge/server` and `/challenge/client` and i got the flag
-### The flag is pwn.college{0IrxlHNlE160OhtUXhIHYgOqu00.0VNxATNxwiM3UDNwIzW
+### The flag is pwn.college{0IrxlHNlE160OhtUXhIHYgOqu00.0VNxATNxwiM3UDNwIzW}
 
 ## Including JavaScript
 
