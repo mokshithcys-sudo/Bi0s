@@ -12,7 +12,7 @@ applications inside isolated environments called containers.
 In simple terms, Docker allows you to run an application with everything it \
 needs without worrying about differences between computers.
 
-### container 
+### Container 
 
 It is a way to **package** application with all necessary dependencies and\
 configurations. This make it portable and can be easily shared and moved \
