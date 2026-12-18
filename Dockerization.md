@@ -4,6 +4,13 @@ Dockerization is the process of packaging an application along with all its \
 dependencies, libraries, configuration files, and runtime environment into a \
 Docker container so that it can run consistently on different systems.
 
+And Dockerization does not mean putting all website files into one folder and \
+connecting them to a terminal.
+
+It means preparing an environment in which your application and its dependencies \
+can run consistently, independently of the host machine's software setup.
+
+
 ### Docker
 
 Docker is an open-source platform used to build, package, run, and manage\
