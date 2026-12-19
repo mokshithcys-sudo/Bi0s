@@ -187,7 +187,7 @@ layer. This allows database data to survive container replacement or removal.
 
 Important Docker Commands Used
 
-| Command | Purpose |
+| **Command** | **Purpose** |
 |--|--|
 | docker --version | Checks Docker version |
 | docker compose version | Checks Compose version |
