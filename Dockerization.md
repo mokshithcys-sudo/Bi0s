@@ -52,7 +52,7 @@ For example, a web application may require separate containers for:
 
 Docker Compose allows these services to work together.
 
-
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a77e1d96-1676-4e2a-9650-e6e133434ae0" />
 
 ### Container 
 
