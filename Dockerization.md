@@ -19,6 +19,32 @@ applications inside isolated environments called containers.
 In simple terms, Docker allows you to run an application with everything it \
 needs without worrying about differences between computers.
 
+Docker uses the host operating system's kernel to run containers, making them \
+lightweight compared to traditional virtual machines.
+
+### A. Docker Image
+A Docker Image is a read-only template containing the application and its \
+required dependencies.
+
+### B. Docker Container
+A Docker Container is a running instance of a Docker Image.
+
+It provides an isolated environment in which the application executes.
+
+### C. Dockerfile
+
+A Dockerfile is a configuration file containing instructions to build a Docker Image.
+
+It specifies:
+- Base image.
+- Required packages.
+- Application files.
+- Working directory.
+- Configuration and startup instructions.
+
+
+
+
 ### Container 
 
 It is a way to **package** application with all necessary dependencies and\
