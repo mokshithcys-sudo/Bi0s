@@ -127,7 +127,40 @@ being the directory where all the required files are present.
 But for that to run we need to use the command ` docker compose up -d ` \
 in the directory containing both the dockers
 
+The code in this file is 
+```
+services:
+  website:
+    build: .
+    container_name: my-website
+    ports:
+      - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
 
+  db:
+    image: mariadb:11.8
+    container_name: my-database
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: user_management
+      MARIADB_USER: phpuser
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  db_data:
+```
 
 
 
