@@ -26,3 +26,19 @@ configurations. This make it portable and can be easily shared and moved \
 around and makes development and deployment more efficient and easy.
 
 They are stored in a **Container repository** 
+
+
+
+
+
+| Command	| Purpose|
+|--|--|
+| docker images |	List images |
+| docker ps	List | running containers |
+| docker compose up -d --build | Build and start services |
+| docker compose down	| Stop and remove Compose containers |
+| docker exec -it my-database mariadb -u phpuser -p user_management |	Access database |
+| docker logs my-website | View website logs |
+| docker save -o my-website.tar myproject-website:latest | Export image |
+| docker load -i my-website.tar | Import image|
+
