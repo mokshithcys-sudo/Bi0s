@@ -162,7 +162,27 @@ volumes:
   db_data:
 ```
 
+Here Website service are:
 
+- Builds the website image using the Dockerfile.
+- Creates a container named my-website.
+- Maps host port 8080 to container port 80.
+- Waits until the database passes its health check before starting.
+- Restarts automatically unless manually stopped.
+
+Database service are:
+
+- Uses the MariaDB 11.8 image.
+- Creates a database named user_management.
+- Creates a database user named phpuser.
+- Reads credentials from the .env file.
+- Mounts the SQL initialization script.
+- Uses a health check to verify database readiness.
+
+Volumes
+
+The db_data volume stores MariaDB data outside the container's writable \
+layer. This allows database data to survive container replacement or removal.
 
 
 
