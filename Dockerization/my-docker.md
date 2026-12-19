@@ -97,10 +97,35 @@ The .env file is used to store environment variables, such as database passwords
 usernames, API keys, and configuration values, separately from your main application \
 configuration.
 
+It contains:
+```
+DB_ROOT_PASSWORD=ROOT_PASSWORD
+DB_PASSWORD=PASSWORD
+```
+
+And then the file permission is restricted using the command
+```
+chmod 600 .env
+```
+
+## Compose.yaml
+
+`compose.yaml` is a configuration file used by Docker Compose to define \
+and manage multiple Docker containers as one complete application.
+
+In this project, i have two containers :
+1. website – runs PHP and Apache.
+2. db – runs MariaDB.
+
+Instead of manually creating and configuring these containers separately, \
+we can define everything in one file `compose.yaml`. 
+
+For building a complete compose docker we use the command `docker compose up -d --build`
+being the directory where all the required files are present.
 
 
-
-
+But for that to run we need to use the command ` docker compose up -d ` \
+in the directory containing both the dockers
 
 
 
