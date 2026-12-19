@@ -187,7 +187,7 @@ layer. This allows database data to survive container replacement or removal.
 
 Important Docker Commands Used
 
-| **Command** | **Purpose** |
+| **Command** | **Usage** |
 |--|--|
 | docker --version | Checks Docker version |
 | docker compose version | Checks Compose version |
@@ -199,6 +199,36 @@ Important Docker Commands Used
 | docker compose logs | Displays service logs |
 | docker logs my-website | Displays website container logs |
 | docker exec -it my-database mariadb -u phpuser -p user_management | Opens a MariaDB command-line session |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
