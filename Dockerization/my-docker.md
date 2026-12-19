@@ -83,15 +83,19 @@ a new database is created.
 
 The given table contains:
 
-- id: Unique identifier for each user.
+- id: Unique number for each user.
 - username: Stores the username.
 - email: Stores the user's email address.
-- password: Stores the password hash.
+- password: Stores the hashed password.
 - role: Defines the user's role, such as user or admin.
 - profile_pic: Stores the profile picture filename.
 - created_at: Records the account creation timestamp.
 
+## .env file
 
+The .env file is used to store environment variables, such as database passwords, \
+usernames, API keys, and configuration values, separately from your main application \
+configuration.
 
 
 
