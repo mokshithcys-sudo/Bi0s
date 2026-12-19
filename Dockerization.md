@@ -54,13 +54,6 @@ Docker Compose allows these services to work together.
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a77e1d96-1676-4e2a-9650-e6e133434ae0" />
 
-### Container 
-
-It is a way to **package** application with all necessary dependencies and\
-configurations. This make it portable and can be easily shared and moved \
-around and makes development and deployment more efficient and easy.
-
-They are stored in a **Container repository** 
 
 ## Dockerization vs Virtualization
 
@@ -72,6 +65,15 @@ They are stored in a **Container repository**
 | Faster startup. | Generally slower startup. |
 | Uses fewer resources. | Uses more resources. |
 | Application-level isolation. | Hardware-level virtualization. |
+
+
+### Container 
+
+It is a way to **package** application with all necessary dependencies and\
+configurations. This make it portable and can be easily shared and moved \
+around and makes development and deployment more efficient and easy.
+
+They are stored in a **Container repository** 
 
 
 ## Basic commands in Docker
