@@ -88,4 +88,6 @@ They are stored in a **Container repository**
 | docker logs my-website | View website logs |
 | docker save -o my-website.tar myproject-website:latest | Export image |
 | docker load -i my-website.tar | Import image|
-
+| docker stop <container> | Stop a container |
+| docker rm <container> | Remove a container |
+| docker rmi <image> | Remove an image |
