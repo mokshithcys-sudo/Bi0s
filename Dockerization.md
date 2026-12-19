@@ -62,6 +62,16 @@ around and makes development and deployment more efficient and easy.
 
 They are stored in a **Container repository** 
 
+## Dockerization vs Virtualization
+
+| Docker | Virtual Machine |
+|--|--|
+| Uses containers. | Uses virtual machines.|
+| Shares the host OS kernel. | Runs a separate guest OS. |
+| Lightweight. | Comparatively heavyweight. |
+| Faster startup. | Generally slower startup. |
+| Uses fewer resources. | Uses more resources. |
+| Application-level isolation. | Hardware-level virtualization. |
 
 
 ## Basic commands in Docker
