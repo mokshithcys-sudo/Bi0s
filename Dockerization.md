@@ -42,6 +42,15 @@ It specifies:
 - Working directory.
 - Configuration and startup instructions.
 
+### D. Docker Compose
+Docker Compose is a tool used to define and manage multiple containers \
+through a single YAML configuration file.
+
+For example, a web application may require separate containers for:
+- PHP and Apache web server.
+- MySQL database.
+
+Docker Compose allows these services to work together.
 
 
 
