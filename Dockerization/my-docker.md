@@ -8,3 +8,109 @@ Here i have used two containers :
 
 1. Website container: Runs PHP using the Apache web server.
 2. Database container: Runs MariaDB and stores application data.
+
+Both containers communicate through a Docker-managed network.
+
+The website is accessible through the browser using port 8080, \
+while the database is accessible internally through the Dockers \
+own  network.
+
+The complete structure is :
+```
+project/
+│
+├── Dockerfile
+├── compose.yaml
+├── .env
+│
+├── database/
+│   └── init.sql
+│
+└── website/
+    ├── admin.php
+    ├── db.php
+    ├── index.php
+    ├── login.php
+    ├── logout.php
+    ├── profile.php
+    └── register.php
+```
+
+## Dockerfile
+
+The code in Dockerfile is
+```
+FROM php:8.3-apache
+
+RUN docker-php-ext-install pdo_mysql
+
+COPY website/ /var/www/html/
+
+EXPOSE 80
+```
+
+Here FROM php:8.3-apache Uses an official PHP image with Apache installed.
+
+RUN docker-php-ext-install pdo_mysql installs the PHP extension required \
+to communicate with MariaDB using PDO.
+
+COPY website/ /var/www/html/  copies the website source files into Apache's document root.
+
+EXPOSE 80 will make the port 80 be used by Apache inside the container.
+
+In simple a Dockerfile defines how the website image is built.
+
+
+## Database 
+
+For database we need to create a table and also mention what it should contain\
+For that i have given the required code in `database` file that is
+
+```
+CREATE TABLE IF NOT EXISTS users (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(20) NOT NULL DEFAULT 'user',
+    profile_pic VARCHAR(255) DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+```
+
+This script is build in such a way that for every new device it is used\
+a new database is created.
+
+The given table contains:
+
+- id: Unique identifier for each user.
+- username: Stores the username.
+- email: Stores the user's email address.
+- password: Stores the password hash.
+- role: Defines the user's role, such as user or admin.
+- profile_pic: Stores the profile picture filename.
+- created_at: Records the account creation timestamp.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
