@@ -185,7 +185,20 @@ The db_data volume stores MariaDB data outside the container's writable \
 layer. This allows database data to survive container replacement or removal.
 
 
+Important Docker Commands Used
 
+| Command | Purpose |
+|--|--|
+| docker --version | Checks Docker version |
+| docker compose version | Checks Compose version |
+| sudo systemctl status docker |Checks Docker service status |
+| docker ps | Lists running containers |
+| docker compose config | Validates Compose configuration |
+| docker compose up -d --build | Builds and starts the application |
+| docker compose down | Stops and removes Compose containers and network |
+| docker compose logs | Displays service logs |
+| docker logs my-website | Displays website container logs |
+| docker exec -it my-database mariadb -u phpuser -p user_management | Opens a MariaDB command-line session |
 
 
 
