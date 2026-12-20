@@ -26,6 +26,8 @@ lightweight compared to traditional virtual machines.
 A Docker Image is a read-only template containing the application and its \
 required dependencies.
 
+In simple way think of it as a blueprint of the container
+
 ### B. Docker Container
 A Docker Container is a running instance of a Docker Image.
 
