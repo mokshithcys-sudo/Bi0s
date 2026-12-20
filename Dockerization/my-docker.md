@@ -79,7 +79,7 @@ CREATE TABLE IF NOT EXISTS users (
 ```
 
 This script is build in such a way that for every new device it is used\
-a new database is created.
+in a new database is created.
 
 The given table contains:
 
