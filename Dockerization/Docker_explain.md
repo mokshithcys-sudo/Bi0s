@@ -61,12 +61,12 @@ Docker Compose allows these services to work together.
 
 | Docker | Virtual Machine |
 |--|--|
-| Uses containers. | Uses virtual machines.|
-| Shares the host OS kernel. | Runs a separate guest OS. |
-| Lightweight. | Comparatively heavyweight. |
-| Faster startup. | Generally slower startup. |
-| Uses fewer resources. | Uses more resources. |
-| Application-level isolation. | Hardware-level virtualization. |
+| Uses containers | Uses virtual machines|
+| Shares the host OS kernel | Runs a separate guest OS |
+| Lightweight | Comparatively heavyweight |
+| Faster startup | Generally slower startup |
+| Uses fewer resources | Uses more resources |
+| Application-level isolation | Hardware-level virtualization |
 
 
 ### Container 
