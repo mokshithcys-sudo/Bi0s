@@ -608,7 +608,7 @@ For that i have used the code
 ```
 and i saved this code in the path `~/public_html/solve.html` and ran the command\
 `python3 -m http.server 1337` this will start serving the website and after that\
-in another terminal i started /challenge/client and i got the flag \
+in another terminal i started /challenge/client and i got the flag 
 
 ### The flag is pwn.college{YU-F7kcKTdAGYxz2CwKkA6pYO0J.0lNxATNxwCMwQjN0IzW}
 
