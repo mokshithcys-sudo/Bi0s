@@ -18,4 +18,6 @@ to enter this as `administrator'--` here `'` will make the variable close and `-
 will make rest of the code in the line as a comment, and by this process we can solve\
 this level.
 
-## 
+## LAB: SQL injection UNION attack, determining the number of columns returned by the query
+
+
