@@ -25,14 +25,18 @@ In this type of injection we will send another query with the original \
 so we will send a injection query using `UNION` method
 
 The injection i used here is `'+UNION+SELECT+NULL,NULL,NULL--` \
-`UNION` combines two query's into one and `NULL` is used when we \
-don't know the data types of the original query's columns yet.\
-Here we used three times because we dont know how many columns \
-are there.
+`UNION` combines two query's into one and `NULL` is used when we don't know the\
+data types of the original query's columns yet. Here we used three times because\
+we dont know how many columns are there.
+
+## LAB: SQL injection UNION attack, finding a column containing text
+
+In this level we are trying to find which column in the original SQL query can \
+display text that we control. In previous level we already found out it is having\
+3 columns now we got the value as `vr9ntb` and it takes one of the place of the \
+`NULL` and the query i used here is `'+UNION+SELECT+NULL,'vr9ntb',NULL--`
 
 ## LAB: 
-
-
 
 
 
