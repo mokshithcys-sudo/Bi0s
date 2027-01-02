@@ -20,3 +20,43 @@ this level.
 
 ## LAB: SQL injection UNION attack, determining the number of columns returned by the query
 
+We need to solve this level using UNION Based sql injection \
+In this type of injection we will send another query with the original \
+so we will send a injection query using `UNION` method
+
+The injection i used here is `'+UNION+SELECT+NULL,NULL,NULL--` \
+`UNION` combines two query's into one and `NULL` is used when we \
+don't know the data types of the original query's columns yet.\
+Here we used three times because we dont know how many columns \
+are there.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
